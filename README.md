@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:000000,50:7A0000,100:FF0000&text=PARTH%20MISHRA&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Full-Stack%20Architect%20%7C%20Open-Source%20Builder&descAlignY=60" alt="Parth Mishra banner"/>
 
 <a href="https://github.com/parthmishra9942">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=FF0000&center=true&vCenter=true&width=950&lines=AI+%26+Machine+Learning+Systems+Engineer;Building+Autonomous+Agents+%26+Vector+Databases;Full-Stack+Architect+%7C+React%2C+FastAPI%2C+TypeScript;250%2B+LeetCode+Problems+Solved+%7C+VIT+Bhopal+2027" alt="typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=FF0000&center=true&vCenter=true&width=950&lines=AI+%26+Machine+Learning+Systems+Engineer;Building+Autonomous+Agents+%26+Vector+Databases;Full-Stack+Architect+%7C+React%2C+FastAPI%2C+TypeScript;350%2B+LeetCode+Problems+Solved+%7C+VIT+Bhopal+2027" alt="typing animation"/>
 </a>
 
 <br><br>
