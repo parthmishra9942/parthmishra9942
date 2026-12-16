@@ -34,6 +34,28 @@ Bookings and payments with an idempotent webhook. In CI against PostgreSQL, the
 same event delivered 100 times is applied **once**. 43 tests.
 [Live API](https://eve-diagnostic-booking.onrender.com/docs)
 
+<div align="center">
+  <a href="https://github.com/parthmishra9942/eve-diagnostic-booking"><img src="assets/showcases/eve-demo.gif" alt="Booking, payment and webhook flow of the diagnostic booking API" width="800"></a>
+</div>
+
+### [VoiceCart](https://github.com/parthmishra9942/voicecart) · JavaScript, PWA
+
+A shopping list you talk to: rule-based command parsing in the browser, suggestions, and
+offline support. Speech-to-text uses the browser's Web Speech API.
+
+<div align="center">
+  <a href="https://github.com/parthmishra9942/voicecart"><img src="assets/showcases/voicecart-demo.gif" alt="VoiceCart adding items by command" width="700"></a>
+</div>
+
+### [AI Meal Tracker](https://github.com/parthmishra9942/Ai-Meal-Tracker) · React, Claude API
+
+Describe a meal in plain words and get estimated calories and macros, with prompts tuned for
+Indian food. The recording uses a sample model reply.
+
+<div align="center">
+  <a href="https://github.com/parthmishra9942/Ai-Meal-Tracker"><img src="assets/showcases/aimealtracker-demo.gif" alt="AI Meal Tracker logging a meal" width="500"></a>
+</div>
+
 ### More
 
 | Project | What it does | Stack |
@@ -41,7 +63,6 @@ same event delivered 100 times is applied **once**. 43 tests.
 | [PartSight](https://github.com/parthmishra9942/partsight) | Finds missing parts in one photo by comparing it with the CAD mask, with no training data | OpenCV |
 | [Insta Insights](https://github.com/parthmishra9942/insta-insights-api) | Licence-gated mobile analytics app with an admin panel, on simulated data | React Native, Express, PostgreSQL |
 | [DPI packet analyzer](https://github.com/parthmishra9942/dpi-packet-analyzer) | Reads `.pcap` files, classifies traffic by TLS SNI, HTTP Host and DNS, applies block rules | Python |
-| [AI Meal Tracker](https://github.com/parthmishra9942/Ai-Meal-Tracker) | Plain-language meal description to calories and macros, tuned for Indian food | React, Claude API |
 | [Job search workflow](https://github.com/parthmishra9942/my-job-search) | Finds jobs, tailors resumes and tracks applications, with a person approving each submission | Python, Claude Code |
 | [DSA practice](https://github.com/parthmishra9942/DsaFromScratch) | Solutions grouped by pattern | Python |
 
