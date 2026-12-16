@@ -11,7 +11,7 @@
 </div>
 
 Final-year B.Tech CSE (AI & ML) at VIT Bhopal, graduating 2027, CGPA 8.70.
-I build backends and AI features, and I measure them. **Open to SDE, backend,
+I build backends and AI features, using Claude Code, and I measure them. **Open to SDE, backend,
 full-stack and AI internships and new-grad roles.**
 
 ---
@@ -20,8 +20,8 @@ full-stack and AI internships and new-grad roles.**
 
 ### [VectorDB](https://github.com/parthmishra9942/vectordb-python) · Python
 
-HNSW, KD-tree and brute-force search, a REST API and a local RAG flow. I traced
-low recall to a disconnected HNSW graph and fixed it: **recall@10 from 57% to
+HNSW, KD-tree and brute-force search, a REST API and a local RAG flow. Fixing a
+disconnected HNSW graph (with Claude Code) took **recall@10 from 57% to
 100%** on 20,000 clustered vectors, with queries about twice as fast.
 
 <div align="center">
