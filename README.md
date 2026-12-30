@@ -41,7 +41,6 @@ flowchart LR
 HNSW, KD-tree and brute-force search, a REST API and a local RAG flow. Fixing a
 disconnected HNSW graph (with Claude Code) took **recall@10 from 57% to
 100%** on 20,000 clustered vectors, with queries about twice as fast.
-Started as a Python port of a C++ tutorial project, then extended and tested.
 
 | 20,000 vectors, 16 dims | Before | After |
 |---|---:|---:|
